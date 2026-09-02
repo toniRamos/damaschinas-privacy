@@ -5,7 +5,7 @@ published with GitHub Pages.
 
 ## Public URL
 
-https://toniramos.github.io/damoschinas-privacy/
+https://toniramos.github.io/damaschinas-privacy/
 
 This is the URL to paste in the Google Play Console
 (*App content → Privacy policy*) and in the app's store listing.
